@@ -130,9 +130,9 @@ async function allocatePorts() {
   }
 
   // Find new free ports
-  const frontendPort = await findFreePort(3000);
-  const backendPort = await findFreePort(frontendPort + 1);
-  const previewProxyPort = await findFreePort(backendPort + 1);
+  const frontendPort = 3000;
+  const backendPort = 3001;
+  const previewProxyPort = 3002;
 
   const ports = {
     frontend: frontendPort,
